@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learning English</title>
+  <link rel="icon" href="app-icon.jpeg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="phone-shell">
+    <aside id="drawer" class="drawer">
+      <div class="drawer-header">
+        <img src="app-icon.jpeg" alt="Learning English icon" class="drawer-icon"/>
+        <div>
+          <h2>Learning English</h2>
+          <p>CEFR A1 - C2</p>
+        </div>
+      </div>
+      <nav id="drawerMenu" class="drawer-menu"></nav>
+      <div class="drawer-footer">
+        <label for="levelSelect">Cấp độ</label>
+        <select id="levelSelect"></select>
+      </div>
+    </aside>
+    <div id="overlay" class="overlay"></div>
+    <div class="app">
+      <header class="topbar">
+        <button id="menuBtn" class="icon-btn">☰</button>
+        <div class="topbar-title">Learning English</div>
+        <button id="speakBtn" class="icon-btn">🔊</button>
+      </header>
+      <main id="appContent" class="content"></main>
+      <nav class="tabbar" id="tabbar"></nav>
+    </div>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
